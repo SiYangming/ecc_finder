@@ -1,0 +1,24 @@
+name: ecc_finder
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.8
+  - pysam
+  - numpy
+  - pandas
+  - matplotlib
+  - pybedtools
+  - minimap2
+  - bwa
+  - samtools
+  - bedtools
+  - fastp
+  - seqtk
+  - cd-hit
+  - unicycler
+  - requests
+  - tidehunter
+  - genrich
+  - pip

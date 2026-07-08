@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+.git/
+log/
+ecc_finder.egg-info/
+test_samples/
+README.md
+COPYING
+ecc_finder.yaml
+ecc_finder_MAC.yaml

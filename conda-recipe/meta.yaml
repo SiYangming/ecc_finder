@@ -1,0 +1,63 @@
+{% set name = "ecc_finder" %}
+{% set version = "1.0.0" %}
+
+package:
+  name: {{ name|lower }}
+  version: {{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+
+requirements:
+  build:
+    - make
+    - git
+    - {{ compiler('c') }}
+    - {{ compiler('cxx') }}
+  host:
+    - python>=3.8,<3.13
+    - pip
+    - setuptools
+    - wheel
+    - requests
+  run:
+    - python>=3.8,<3.13
+    - pysam
+    - numpy
+    - pandas
+    - matplotlib
+    - pybedtools
+    - minimap2
+    - bwa
+    - samtools
+    - bedtools
+    - fastp
+    - seqtk
+    - cd-hit
+    - unicycler
+    - requests
+    - pip
+
+test:
+  commands:
+    - ecc_finder.py --version
+    - ecc_finder.py --help
+    - TideHunter 2>&1 | head -2
+    - Genrich 2>&1 | head -2
+
+about:
+  home: https://github.com/njaupanpan/ecc_finder
+  license: GPL-3.0
+  license_file: COPYING
+  summary: "ecc_finder: A robust and accurate detection tool to detect eccDNA using Illumina and ONT sequencing"
+  description: |
+    ecc_finder is a tool for detecting extrachromosomal circular DNA (eccDNA)
+    from sequencing data. TideHunter and Genrich are built from source since
+    they are not available on conda channels for osx-arm64.
+
+extra:
+  maintainers:
+    - YangmingSi

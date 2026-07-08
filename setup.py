@@ -23,3 +23,4 @@ setup(
           ],
     scripts=scripts,
     zip_safe=True
+)

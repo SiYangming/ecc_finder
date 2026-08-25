@@ -1,0 +1,137 @@
+Aug-19 15:05:25.242 [main] DEBUG nextflow.cli.Launcher - $> nextflow run verify.nf -c verify.config -resume
+Aug-19 15:05:25.330 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.6
+Aug-19 15:05:25.356 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/siyangming/.nextflow/plugins; core-plugins: nf-amazon@3.9.2,nf-azure@1.22.6,nf-cloudcache@0.6.0,nf-codecommit@0.5.3,nf-console@1.3.0,nf-google@1.27.3,nf-k8s@1.5.4,nf-seqera@0.21.1,nf-tower@1.28.2,nf-wave@1.21.0
+Aug-19 15:05:25.378 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Aug-19 15:05:25.379 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Aug-19 15:05:25.382 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Aug-19 15:05:25.397 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Aug-19 15:05:25.522 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Aug-19 15:05:25.528 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Aug-19 15:05:25.565 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/verify.config
+Aug-19 15:05:25.567 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/verify.config
+Aug-19 15:05:25.572 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Aug-19 15:05:25.589 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Aug-19 15:05:25.937 [main] WARN  nextflow.config.ConfigBuilder - It appears you have never run this project before -- Option `-resume` is ignored
+Aug-19 15:05:25.955 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Aug-19 15:05:25.955 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Aug-19 15:05:25.973 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/siyangming/.nextflow/secrets/store.json
+Aug-19 15:05:25.976 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@3ed7821] - activable => nextflow.secret.LocalSecretsProvider@3ed7821
+Aug-19 15:05:25.990 [main] DEBUG nextflow.cli.CmdRun - Launching `verify.nf` [nauseous_gilbert] - revision: 2e84d440d7
+Aug-19 15:05:26.084 [main] DEBUG nextflow.Session - Session UUID: adfbc247-3338-4f2b-a471-5863ca126213
+Aug-19 15:05:26.085 [main] DEBUG nextflow.Session - Run name: nauseous_gilbert
+Aug-19 15:05:26.085 [main] DEBUG nextflow.Session - Executor pool size: 128
+Aug-19 15:05:26.095 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Aug-19 15:05:26.101 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Aug-19 15:05:26.129 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.6 build 12646
+  Created: 09-07-2026 18:49 UTC (10-07-2026 02:49 CDT)
+  System: Linux 3.10.0-1160.118.1.el7.x86_64
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 17.0.14-internal+0-adhoc..src
+  Encoding: UTF-8 (ANSI_X3.4-1968)
+  Process: 27214@localhost.localdomain [127.0.0.1]
+  CPUs: 128 - Mem: 503.4 GB (33.3 GB) - Swap: 76 GB (74.7 GB)
+Aug-19 15:05:26.157 [main] DEBUG nextflow.Session - Work-dir: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work [xfs]
+Aug-19 15:05:26.159 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/bin
+Aug-19 15:05:26.169 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Aug-19 15:05:26.178 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Aug-19 15:05:26.180 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Aug-19 15:05:26.219 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Aug-19 15:05:26.227 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 129; maxThreads: 1000
+Aug-19 15:05:26.543 [main] DEBUG nextflow.Session - Session start
+Aug-19 15:05:26.557 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Aug-19 15:05:27.277 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Aug-19 15:05:27.497 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Aug-19 15:05:27.497 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Aug-19 15:05:27.506 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Aug-19 15:05:27.514 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=128; memory=503.4 GB; capacity=128; pollInterval=100ms; dumpInterval=5m
+Aug-19 15:05:27.516 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Aug-19 15:05:27.554 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'ECC_FINDER_SPLIT_DETECT': maxForks=0; fair=false; array=0
+Aug-19 15:05:27.603 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Aug-19 15:05:27.604 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Aug-19 15:05:27.606 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'ECC_FINDER_MERGE_SCORE': maxForks=0; fair=false; array=0
+Aug-19 15:05:27.615 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Aug-19 15:05:27.615 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Aug-19 15:05:27.617 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'ECC_FINDER_ONT_MERGE': maxForks=0; fair=false; array=0
+Aug-19 15:05:27.625 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Aug-19 15:05:27.625 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Aug-19 15:05:27.626 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'ECC_FINDER_DISTRIBUTION': maxForks=0; fair=false; array=0
+Aug-19 15:05:27.629 [main] DEBUG nextflow.Session - Process names: ECC_FINDER_SPLIT_DETECT, ECC_FINDER_DISTRIBUTION, ECC_FINDER_ONT_MERGE, ECC_FINDER_MERGE_SCORE
+Aug-19 15:05:27.632 [main] DEBUG nextflow.Session - Igniting dataflow network (12)
+Aug-19 15:05:27.632 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > ECC_FINDER_SPLIT_DETECT
+Aug-19 15:05:27.633 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > ECC_FINDER_MERGE_SCORE
+Aug-19 15:05:27.634 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > ECC_FINDER_ONT_MERGE
+Aug-19 15:05:27.634 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > ECC_FINDER_DISTRIBUTION
+Aug-19 15:05:27.635 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_34726486f579719d: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/modules/local/ecc_finder_slim/ont_merge/main.nf
+  Main: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/verify.nf
+  _nf_script_5eb172af3beb4c89: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/modules/local/ecc_finder_slim/distribution/main.nf
+  _nf_script_857aa443233f4bbd: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/modules/local/ecc_finder_slim/split_detect/main.nf
+  _nf_script_c4b1e0ab74eeb693: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/modules/local/ecc_finder_slim/merge_score/main.nf
+Aug-19 15:05:27.635 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Aug-19 15:05:27.635 [main] DEBUG nextflow.Session - Session await
+Aug-19 15:05:27.960 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Aug-19 15:05:27.963 [Task submitter] INFO  nextflow.Session - [b9/1df584] Submitted process > ECC_FINDER_DISTRIBUTION (test)
+Aug-19 15:05:27.977 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Aug-19 15:05:27.977 [Task submitter] INFO  nextflow.Session - [ce/838d7a] Submitted process > ECC_FINDER_SPLIT_DETECT (test)
+Aug-19 15:05:27.986 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Aug-19 15:05:27.987 [Task submitter] INFO  nextflow.Session - [93/690c62] Submitted process > ECC_FINDER_MERGE_SCORE (test)
+Aug-19 15:05:28.010 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Aug-19 15:05:28.011 [Task submitter] INFO  nextflow.Session - [0c/eec634] Submitted process > ECC_FINDER_ONT_MERGE (test)
+Aug-19 15:05:34.738 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: ECC_FINDER_ONT_MERGE (test); status: COMPLETED; exit: 125; error: -; workDir: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work/0c/eec6343bbd010d714f2cdfda41ffb3]
+Aug-19 15:05:34.739 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Aug-19 15:05:34.762 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=ECC_FINDER_ONT_MERGE (test); work-dir=/data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work/0c/eec6343bbd010d714f2cdfda41ffb3
+  error [nextflow.exception.ProcessFailedException]: Process `ECC_FINDER_ONT_MERGE (test)` terminated with an error exit status (125)
+Aug-19 15:05:34.811 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: ECC_FINDER_SPLIT_DETECT (test); status: COMPLETED; exit: 125; error: -; workDir: /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work/ce/838d7a6f2691baaa1a5cd686212b0d]
+Aug-19 15:05:34.814 [TaskFinalizer-2] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=ECC_FINDER_SPLIT_DETECT (test); work-dir=/data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work/ce/838d7a6f2691baaa1a5cd686212b0d
+  error [nextflow.exception.ProcessFailedException]: Process `ECC_FINDER_SPLIT_DETECT (test)` terminated with an error exit status (125)
+Aug-19 15:05:34.816 [TaskFinalizer-1] ERROR nextflow.processor.TaskProcessor - Error executing process > 'ECC_FINDER_ONT_MERGE (test)'
+
+Caused by:
+  Process `ECC_FINDER_ONT_MERGE (test)` terminated with an error exit status (125)
+
+
+Command executed:
+
+  ont_merge.py \
+      --site site.bed \
+      --paf-bed paf.bed \
+      --ref ref.fa \
+      --prefix test \
+      --min-bound 0.5 \
+  
+  
+  cat <<-END_VERSIONS > versions.yml
+  "ECC_FINDER_ONT_MERGE":
+      ecc_finder_slim: 1.0.0
+  END_VERSIONS
+
+Command exit status:
+  125
+
+Command output:
+  (empty)
+
+Command error:
+  Unable to find image 'quay.io/bioinfortools/ecc_finder_slim:1.0.0' locally
+  1.0.0: Pulling from bioinfortools/ecc_finder_slim
+  docker: no matching manifest for linux/amd64 in the manifest list entries.
+  See 'docker run --help'.
+
+Work dir:
+  /data1/users/siyangming/PlanteccDNADB/eccsplorer_wt/slim_verify/work/0c/eec6343bbd010d714f2cdfda41ffb3
+
+Container:
+  quay.io/bioinfortools/ecc_finder_slim:1.0.0
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+Aug-19 15:05:34.825 [TaskFinalizer-1] DEBUG nextflow.Session - Session aborted -- Cause: Process `ECC_FINDER_ONT_MERGE (test)` terminated with an error exit status (125)
+Aug-19 15:05:34.855 [TaskFinalizer-1] WARN  n.processor.TaskPollingMonitor - Killing running tasks (2)
+Aug-19 15:05:34.877 [TaskFinalizer-1] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=2; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=2; succeedDuration=0ms; failedDuration=13.5s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=4; peakCpus=4; peakMemory=0; ]
+Aug-19 15:05:34.909 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Aug-19 15:05:35.054 [main] DEBUG nextflow.Session - Session await > all processes finished
+Aug-19 15:05:35.055 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Aug-19 15:05:35.060 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=2; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=2; succeedDuration=0ms; failedDuration=13.5s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=4; peakCpus=4; peakMemory=0; ]
+Aug-19 15:05:35.071 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Aug-19 15:05:35.087 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

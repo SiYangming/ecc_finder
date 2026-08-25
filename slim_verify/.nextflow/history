@@ -1,0 +1,1 @@
+2026-08-19 15:08:56	5.8s	condescending_bell	ERR	2e84d440d7760089474e2b277d45970f	484f7271-7170-4b76-a3ef-768c760de48f	nextflow run verify.nf -c verify.config
